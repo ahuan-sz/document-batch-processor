@@ -1,0 +1,5 @@
+date,customer,amount,category,note
+2026-06-01,Acme Studio,$120.50,Automation,API sync setup
+2026-06-03,Northwind Lab,300,Data Cleanup,CSV normalization
+2026-06-04,Blue Finch,$80.00,Automation,Daily report script
+2026-06-06,,45.5,Support,Missing customer example

@@ -1,0 +1,5 @@
+{
+  "required_fields": ["date", "customer", "amount", "category"],
+  "amount_field": "amount",
+  "category_field": "category"
+}
